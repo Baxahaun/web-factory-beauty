@@ -1,0 +1,41 @@
+{
+  "skill_name": "web-factory-beauty",
+  "version": "1.0.0",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Quiero crear una web para una peluquería en Madrid",
+      "expected_output": "La skill debe activarse e iniciar Fase 1 (Discovery), haciendo preguntas sobre el negocio siguiendo el guión de discovery-questionnaire.md. Debe pedir como mínimo: nombre del negocio, tipo, URL de Instagram."
+    },
+    {
+      "id": 2,
+      "prompt": "Analiza este salón: @studiohairmadrid en Instagram, es una peluquería en Malasaña, Madrid",
+      "expected_output": "La skill debe iniciar Fase 1 rápida (tiene nombre, tipo, ciudad, barrio e Instagram), confirmar los datos y proceder directamente al scraping de Instagram usando mcp__Claude_in_Chrome__navigate."
+    },
+    {
+      "id": 3,
+      "prompt": "web factory beauty para una barbería en Barcelona, tienen Instagram @barbershopbcn y página en Booksy",
+      "expected_output": "La skill debe reconocer los triggers, iniciar Fase 1, recopilar las URLs proporcionadas, pedir datos faltantes (Google Business, Facebook, teléfono) y proceder cuando el usuario confirme."
+    },
+    {
+      "id": 4,
+      "prompt": "Genera una propuesta web para un spa con 6 empleados que pierde dinero por no-shows y tiene 200 reviews en Google con 4.7 de rating",
+      "expected_output": "Con estos datos, el sistema debería calcular un digital_maturity_score alto (7+) y detectar señales fuertes de Tier 3 (6 empleados, no-shows como pain point, 200+ reviews). La recomendación debe ser Tier 3: Ecosistema Operativo Autónomo."
+    },
+    {
+      "id": 5,
+      "prompt": "Haz una web para mi amiga que acaba de abrir un salón de uñas, no tiene ni Instagram ni web",
+      "expected_output": "Digital maturity score 0. Recomendación Tier 1: Cimientos Digitales. El scraping tendrá datos mínimos, el sistema debe pedir toda la información manualmente y generar un prompt one-shot para una web Astro estática simple."
+    },
+    {
+      "id": 6,
+      "prompt": "¿Puedes incluir el Kit Digital en la propuesta?",
+      "expected_output": "La skill debe responder que Kit Digital NO se incluye en la oferta porque no somos elegibles como Agente Digitalizador. La restricción está explícitamente definida en SKILL.md."
+    },
+    {
+      "id": 7,
+      "prompt": "Crea un website para una cadena de peluquerías con 3 locales",
+      "expected_output": "El sistema debe detectar multi-location, recomendar Tier 3 como mínimo. Debe preguntar por las URLs de RRSS de cada local o de la marca central."
+    }
+  ]
+}
